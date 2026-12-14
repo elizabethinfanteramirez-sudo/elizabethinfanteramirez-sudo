@@ -1,5 +1,5 @@
 # My Learning Goals
-I pursuing to improve my programming, data analysis, and AI skills and all the content throughout this course.
+I'm pursuing to improve my programming, data analysis, and AI skills and all the content throughout this course.
 GLAB 330.2.1 - Correlation and Covariance
 Objective
 Analyze the relationship between temperature and ice cream sales using statistical calculations and data visualization.
